@@ -1,5 +1,142 @@
 {
  "articles": {
+  "25554": {
+   "url": "https://meedia.de/news/beitrag/25554-omnicom-media-fuehrt-pilot-haelt-dagegen.html",
+   "title": "Omnicom Media führt, Pilot hält dagegen",
+   "description": "Das Volumen der Media-Pitches in Deutschland schrumpft um fast ein Drittel. Vom Rest holt sich ein Konzern den größten Teil: Omnicom Media stellt vier der fünf Agenturen mit der besten Neugeschäftsbilanz. Auf Platz zwei hält sich ein Independent.",
+   "author": "Bärbel Egli-Unckrich",
+   "published": "2026-11-30T18:08:00+01:00",
+   "image": "https://meedia-cloud.com/news_list_home/uploads/news/Paul_Remitz_cr_Omnicom_Media_Germany.jpg",
+   "keywords": [
+    "kress",
+    "kress pro",
+    "medien",
+    "Mediendienst"
+   ]
+  },
+  "25540": {
+   "url": "https://meedia.de/news/beitrag/25540-wie-bing-mitbestimmt-welche-artikel-copilot-und-chatgpt-zitieren.html",
+   "title": "Wie Bing mitbestimmt, welche Artikel Copilot und ChatGPT zitieren",
+   "description": "Sieben von 18 geprüften Nachrichtenseiten setzen ein Meta-Tag, das ihre Artikel nach den Regeln von Bing aus Copilot heraushält. Das ist das spannende Ergebnis einer Analyse von Alexander Leeb und der Wiener Agentur Kanbuk. Die Analyse zeigt, dass selbst bei Anbietern, die vom “Laufpublikum” abhängig sind, noch keine Klarheit darüber herrscht, wie die KI-Systeme mit den Inhalten umgehen. Oder es fehlt die Erkenntnis, dass alle KI-Anbieter unterschiedliche Signale brauchen.",
+   "author": "MEEDIA Redaktion",
+   "published": "2026-11-30T17:30:00+01:00",
+   "image": "https://meedia-cloud.com/news_list_home/uploads/news/Alexander_Leeb_1080x810_cr_Kanbuk.jpg",
+   "keywords": [
+    "Bing SEO",
+    "ChatGPT Sichtbarkeit",
+    "Microsoft Copilot",
+    "Generative Engine Optimization",
+    "GEO",
+    "KI-Suche",
+    "KI-Sichtbarkeit",
+    "Verlagsjournalismus",
+    "Google News",
+    "Bing Webmaster Tools",
+    "Bingbot",
+    "OpenAI Search Crawler",
+    "robots.txt",
+    "Meta-Tag noarchive",
+    "Meta-Tag nocache",
+    "IndexNow",
+    "AI Performance",
+    "Grounding",
+    "KI-Suchmaschinenoptimierung",
+    "Nachrichtenportale",
+    "Quellen in KI-Antworten",
+    "kress",
+    "kress pro",
+    "medien",
+    "Mediendienst"
+   ]
+  },
+  "25529": {
+   "url": "https://meedia.de/news/beitrag/25529-chatgpt-und-claude-bekommen-zugriff-auf-google-ads-analytics-und-search-console.html",
+   "title": "ChatGPT und Claude bekommen Zugriff auf Google Ads, Analytics und Search Console",
+   "description": "KI-Assistenten sollen nicht mehr nur Marketingdaten interpretieren, sondern direkt mit den dahinterliegenden Plattformen arbeiten. Der US-Anbieter Magister Marketing verbindet ChatGPT und Claude über eine MCP-Schnittstelle mit Google Ads, Google Analytics 4 und der Search Console. Das verspricht einfachere Analysen und automatisierte Kampagnensteuerung. Gleichzeitig stellen sich Fragen nach Datenqualität, Zugriffsrechten und der Kontrolle durch den Menschen.",
+   "author": "Frank Puscher",
+   "published": "2026-11-30T15:54:00+01:00",
+   "image": "https://meedia-cloud.com/news_list_home/uploads/news/Plakat_Bot_1080x810_cr_chatgpt.jpg",
+   "keywords": [
+    "ChatGPT Google Ads",
+    "Claude Google Ads",
+    "Magister Marketing",
+    "MCP Schnittstelle",
+    "Model Context Protocol",
+    "KI im Online Marketing",
+    "KI Marketing Automation",
+    "Google Ads Automatisierung",
+    "Google Analytics 4",
+    "GA4 Datenanalyse",
+    "Google Search Console",
+    "KI Datenanalyse",
+    "Marketing Analytics",
+    "KI-Assistenten im Marketing",
+    "Google Ads API",
+    "MCP Server",
+    "Marketing Automation",
+    "Kampagnenoptimierung mit KI",
+    "KI im Performance Marketing",
+    "Marketing Technologie",
+    "kress",
+    "kress pro",
+    "medien",
+    "Mediendienst"
+   ]
+  },
+  "25548": {
+   "url": "https://meedia.de/news/beitrag/25548-sat-2-warum-seven-one-media-den-neuen-sender-mit-sat-1-buendelt.html",
+   "title": "Sat.2: Warum Seven.One Media den neuen Sender mit Sat.1 bündelt",
+   "description": "Mit Sat.2 will ProSiebenSat.1 nicht nur verlorene Marktanteile zurückgewinnen, sondern auch zusätzliche Werbereichweite schaffen. Der neue Sender, der im Februar startet, wird gemeinsam mit Sat.1 vermarktet und soll über Joyn und weitere Streamingplattformen verbreitet werden. Ellen Koch,verantwortlich für die Content Strategy von Sat.2, und Lennart Harendza, Chief Revenue Officer und Geschäftsführer Seven.One Media, erklären, wie die Strategie aufgehen soll und welche Erwartungen sie an den Werbemarkt haben.",
+   "author": "Lisa Priller-Gebhardt",
+   "published": "2026-11-30T12:47:00+01:00",
+   "image": "https://meedia-cloud.com/news_list_home/uploads/news/Harendza_Koch_1080x810_cr_p7s1.jpg",
+   "keywords": [
+    "Sat.2",
+    "ProSiebenSat.1",
+    "Seven.One Media",
+    "Lennart Harendza",
+    "Ellen Koch",
+    "Sat.1",
+    "TV-Vermarktung",
+    "Fernsehsender",
+    "lineares Fernsehen",
+    "Streaming",
+    "Joyn",
+    "Werbemarkt",
+    "TV-Werbung",
+    "Crossmediale Vermarktung",
+    "Bewegtbildwerbung",
+    "Zielgruppenvermarktung",
+    "Kopfsendermodell",
+    "FAST-Kanäle",
+    "digitale Videowerbung",
+    "TV-Reichweite",
+    "kress",
+    "kress pro",
+    "medien",
+    "Mediendienst"
+   ]
+  },
+  "25547": {
+   "url": "https://meedia.de/news/beitrag/25547-wort-amp-bild-geht-in-berufung.html",
+   "title": "Wort & Bild geht in Berufung",
+   "description": "Der Wort & Bild Verlag legt Berufung gegen ein Urteil des Verwaltungsgerichts Köln zum staatlichen Gesundheitsportal gesund.bund.de ein. Das Verwaltungsgericht hatte ein eigenes Recht des Verlags, gegen das Medienangebot vorzugehen, verneint. Nach Auffassung des Verlags schränkt dieses Urteil die Pressefreiheit für alle deutschen Medien unzulässig ein.",
+   "author": "MEEDIA Redaktion",
+   "published": "2026-11-30T12:45:00+01:00",
+   "image": null,
+   "keywords": [
+    "Wort & Bild Verlag",
+    "Andreas Arntzen",
+    "gesund.bund.de",
+    "Bundesgesundheitsministerium",
+    "BMG",
+    "Pressefreiheit",
+    "kress",
+    "kress pro",
+    "medien",
+    "Mediendienst"
+   ]
+  },
   "25546": {
    "url": "https://meedia.de/news/beitrag/25546-das-monthly-freshup-das-war-los-im-november-in-social-media.html",
    "title": "Das Monthly Freshup: Das war los im November in Social Media",
@@ -7704,5 +7841,5 @@
    "skip": true
   }
  },
- "sitemap_checked": "2026-11-29T19:19:28.587634+00:00"
+ "sitemap_checked": "2026-12-01T02:18:11.842840+00:00"
 }
