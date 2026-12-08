@@ -1,5 +1,79 @@
 {
  "articles": {
+  "25553": {
+   "url": "https://meedia.de/news/beitrag/25553-podcastvermarktung-naehe-trifft-daten.html",
+   "title": "Podcastvermarktung: Nähe trifft Daten",
+   "description": "Podcasts punkten bei Werbekunden mit aufmerksamen Zielgruppen, glaubwürdigen Hosts und hoher Werbeakzeptanz. Und inzwischen kann die Gattung noch deutlich mehr: Targeting wird präziser, Kampagnen lassen sich automatisiert ausspielen, die Messbarkeit verbessert sich – und Video eröffnet zusätzliche Werbeflächen.",
+   "author": "Lisa Priller-Gebhardt",
+   "published": "2026-12-07T12:43:00+01:00",
+   "image": "https://meedia-cloud.com/news_list_home/uploads/news/Krawczyk_Mann_Buer_1080x810_cr_seven_one_allcasts_soundsgood.jpg",
+   "keywords": [
+    "Podcast Werbung",
+    "Podcast Vermarktung",
+    "Podcast Marketing",
+    "Podcast Werbemarkt",
+    "Programmatic Audio",
+    "Podcast Advertising",
+    "Podcast Targeting",
+    "Podcast Reichweite",
+    "Podcast Werbewirkung",
+    "Podcast Datenanalyse",
+    "Audio Advertising",
+    "Videopodcasts",
+    "Host-Read-Ads",
+    "Podcast Monetarisierung",
+    "RMS Podcast Studie 2026",
+    "ma Podcast",
+    "Podcast Analytics",
+    "Audio Ad-Tech",
+    "digitale Audiowerbung",
+    "Podcast Trends 2026",
+    "kress",
+    "kress pro",
+    "medien",
+    "Mediendienst"
+   ]
+  },
+  "25601": {
+   "url": "https://meedia.de/news/beitrag/25601-werbemarktprognose-2027-deutschland-waechst-langsamer-als-der-rest-der-welt.html",
+   "title": "Werbemarktprognose 2027: Deutschland wächst langsamer als der Rest der Welt",
+   "description": "Nach Dentsu legt nun Madison & Wall seine Werbemarktprognose vor. In der Richtung sind sich beide einig: Digital wächst, TV und Print verlieren, Deutschland hinkt hinterher. Beim Volumen liegen die Prognosen dagegen weit auseinander. Madison & Wall setzt den deutschen Markt rund 40 Prozent größer an.",
+   "author": "Bärbel Egli-Unckrich",
+   "published": "2026-12-07T12:40:00+01:00",
+   "image": "https://meedia-cloud.com/news_list_home/uploads/news/Geld_Euro_imago0755403356h.jpg",
+   "keywords": [
+    "Madison & Wall",
+    "Werbemarkt",
+    "Prognose",
+    "kress",
+    "kress pro",
+    "medien",
+    "Mediendienst"
+   ]
+  },
+  "25602": {
+   "url": "https://meedia.de/news/beitrag/25602-werbeinvestitionen-steigen-um-3-4-prozent-aber-das-wachstum-flacht-ab.html",
+   "title": "Werbeinvestitionen steigen um 3,4 Prozent, aber das Wachstum flacht ab",
+   "description": "Der ZAW erwartet für 2026 ein Plus von 2,7 Prozent im deutschen Gesamtwerbemarkt. Bei den Nettowerbeeinnahmen der Medien zeichnet sich nach Jahren der Beschleunigung Stillstand ab: Sie dürften wie im Vorjahr um rund 4,3 Prozent zulegen. Bei den Werbeinvestitionen erwartet der ZAW in seiner Endjahresprognose für 2026 ein Plus von 3,4 Prozent – nach 3,3 Prozent im Vorjahr. Für 2027 könnte das Wachstum weiter nachlassen, während sich Herausforderungen noch verschärfen dürften, so der ZAW.",
+   "author": "Reiner Kepler",
+   "published": "2026-12-07T12:39:00+01:00",
+   "image": "https://meedia-cloud.com/news_list_home/uploads/news/Andreas_F_Schubert_ZAW.jpg",
+   "keywords": [
+    "Werbeinvestitionen",
+    "steigen um 3",
+    "4 Prozent",
+    "Wachstum flacht ab",
+    "Gesamtwerbemarkt",
+    "ZAW",
+    "Nettowerbeeinnahmen",
+    "Bundesregierung",
+    "Andreas F. Schubert",
+    "kress",
+    "kress pro",
+    "medien",
+    "Mediendienst"
+   ]
+  },
   "25600": {
    "url": "https://meedia.de/news/beitrag/25600-quot-handelsblatt-quot-inhalte-ueber-chatgpt-und-claude-nutzen.html",
    "title": "\"Handelsblatt\"-Inhalte über ChatGPT und Claude nutzen",
@@ -9276,5 +9350,5 @@
    "skip": true
   }
  },
- "sitemap_checked": "2026-12-06T19:19:26.217714+00:00"
+ "sitemap_checked": "2026-12-08T02:08:12.339215+00:00"
 }
